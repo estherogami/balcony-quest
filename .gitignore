@@ -49,3 +49,7 @@ vite.config.ts.timestamp-*
 # playwright
 /playwright-report/
 /test-results/
+
+# local tooling
+/.agents/
+/.claude/
